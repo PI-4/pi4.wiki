@@ -5,8 +5,9 @@ O botão “Prioridade” tem a função de gerar uma senha com nome prioridade 
 O botão "Chamar Senha" irá chamar a próxima senha disponível no painel.
 
 Manual do Usuário, Documento do projeto e do suporte disponíveis nos arquivos da aplicação.
- Link para acessar drive com  os vídeos de teste automatizado e funcionalidade do site respectivamente:
-*
+
+Link para acessar drive com  os vídeos de teste automatizado e funcionalidade do site respectivamente:
+* https://drive.google.com/drive/folders/1SbUALU5MbQLSAwloyd7uSngas1Gj4_Bf?usp=sharing
 
 
 * Desenvolvimento e Gerencia - Fernanda Mota.
