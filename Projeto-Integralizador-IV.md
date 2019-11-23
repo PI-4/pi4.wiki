@@ -9,7 +9,7 @@ Manual do Usuário, Documento do projeto e do suporte disponíveis nos arquivos 
 Link para acessar drive com  os vídeos de teste automatizado e funcionalidade do site respectivamente:
 * https://drive.google.com/drive/folders/1SbUALU5MbQLSAwloyd7uSngas1Gj4_Bf?usp=sharing
 
-
+Componentes - 
 * Desenvolvimento e Gerencia - Fernanda Mota.
 * Analise do Sistema e levantamento de Requisitos – Marcelo Lino.
 * Documentação – Julio Anderson, Marinaldo Carvalho.
