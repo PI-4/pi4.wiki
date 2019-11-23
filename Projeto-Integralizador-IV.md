@@ -4,6 +4,8 @@ A tela principal possui 3 botões, “Prioridade”, “Convencional”, “Cham
 O botão “Prioridade” tem a função de gerar uma senha com nome prioridade e a numeração de acordo com a posição de chegada. O botão “Convencional” tem a função de gerar uma senha com nome Convencional e com numeração da posição de acordo com a ordem de chegada.
 O botão "Chamar Senha" irá chamar a próxima senha disponível no painel.
 
+Manual do Usuário, Documento do projeto e do suporte disponíveis nos arquivos da aplicação.
+
 
 Desenvolvedora - Fernanda Mota.
 Analista – Marcelo Lino.
