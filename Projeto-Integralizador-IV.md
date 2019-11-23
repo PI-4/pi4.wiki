@@ -7,7 +7,7 @@ O botão "Chamar Senha" irá chamar a próxima senha disponível no painel.
 Manual do Usuário, Documento do projeto e do suporte disponíveis nos arquivos da aplicação.
 
 
-Desenvolvedora - Fernanda Mota.
-Analista – Marcelo Lino.
-Documentação – Julio Anderson, Marinaldo Carvalho.
+* Desenvolvimento e Gerencia - Fernanda Mota.
+* Analise do Sistema e levantamento de Requisitos – Marcelo Lino.
+* Documentação – Julio Anderson, Marinaldo Carvalho.
 
